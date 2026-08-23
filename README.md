@@ -1,30 +1,4 @@
-# Struktur GitHub Repository
 
-```text
-ecommerce-fashion-data-analysis/
-│
-├── README.md
-│
-├── notebooks/
-│   └── E_Commerce_Fashion_Data_Analysis_Gayanara_Fashion.ipynb
-│
-├── data/
-   ├── customers.csv
-   ├── orders.csv
-   ├── order_items.csv
-   ├── products.csv
-   └── reviews.csv
-```
-
-## Fungsi masing-masing folder
-
-| Folder/File  | Fungsi                    |
-| ------------ | ------------------------- |
-| `README.md`  | Dokumentasi utama project |
-| `notebooks/` | Notebook analisis lengkap |
-| `data/`      | Dataset CSV               |
-
----
 
 # README.md
 
@@ -54,7 +28,33 @@ The analysis goes beyond basic sales reporting by examining the complete custome
 The main objective is to transform raw e-commerce transaction data into **actionable business insights** that can support marketing, customer retention, product, and operational decisions.
 
 ---
+## Struktur GitHub Repository
 
+```text
+ecommerce-fashion-data-analysis/
+│
+├── README.md
+│
+├── notebooks/
+│   └── E_Commerce_Fashion_Data_Analysis_Gayanara_Fashion.ipynb
+│
+├── data/
+   ├── customers.csv
+   ├── orders.csv
+   ├── order_items.csv
+   ├── products.csv
+   └── reviews.csv
+```
+
+## Fungsi masing-masing folder
+
+| Folder/File  | Fungsi                    |
+| ------------ | ------------------------- |
+| `README.md`  | Dokumentasi utama project |
+| `notebooks/` | Notebook analisis lengkap |
+| `data/`      | Dataset CSV               |
+
+---
 ## 📂 Dataset
 
 The project uses five main datasets:
